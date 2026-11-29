@@ -1,0 +1,36 @@
+# Replace only the video and cover of a delivered reel's Release, keeping its caption.
+# Use: render the new version with "Daily Quran reel" (publish off, e.g. a forced background),
+# then run this with that run's id and the Release tag, e.g. reel-2026-11-29-morning.
+name: Replace a Release's video
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Id of the Daily Quran reel run that made the new video"
+        required: true
+      tag:
+        description: "Release tag to update, e.g. reel-2026-11-29-morning"
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          run-id: ${{ github.event.inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: new
+      - name: Upload reel.mp4 and cover.jpg to the Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.inputs.tag }}
+        run: |
+          vid=$(find new -name reel.mp4 | head -1)
+          [ -n "$vid" ] || { echo "::error::no reel.mp4 in run ${{ github.event.inputs.run_id }}"; exit 1; }
+          files="$vid"
+          cov=$(find new -name cover.jpg | head -1); [ -n "$cov" ] && files="$files $cov"
+          gh release upload "$TAG" $files --clobber --repo "$GITHUB_REPOSITORY"
+          echo "::notice::replaced $(basename -a $files | tr '\n' ' ')in $TAG"

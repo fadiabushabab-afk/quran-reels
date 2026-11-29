@@ -1110,13 +1110,14 @@
   "friday": false,
   "title": "«حسبنا الله ونعم الوكيل»",
   "reciter": "shuraym",
-  "background": "video: 1000473823.mp4",
+  "background": "video: 1000473824.mp4",
   "seconds": 27.73,
   "cover_ms": 1500,
   "action": "سلّم أمرًا يُقلقك إلى الله اليوم، وقل: حسبي الله ونعم الوكيل",
   "slot": "morning",
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-11-29-morning"
-  }
+  },
+  "note": "background changed 29 Nov from 1000473823.mp4 (used the evening before); video replaced in the Release"
  }
 ]
