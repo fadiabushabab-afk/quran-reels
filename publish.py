@@ -246,14 +246,21 @@ def merged(history, entry):
     return [h for h in history if not same_reel(h, entry)] + [entry]
 
 
-def record(meta, results, path, stories=None):
+def record(meta, results, path, stories=None, release=None):
     """Append the passage to history once anything was posted (never for --surah test runs).
+    A reel that failed everywhere but was still delivered as a Release is recorded too, with an
+    empty "posted" and its "delivered" link: it may be posted by hand from the Release, so its
+    passage and background must count as used. (28 Nov: the failed evening reel was not recorded,
+    and the next morning reused its background and group.) An empty "posted" does not count as
+    done, so the 45-minute retry still runs, and picks a fresh passage and background.
     Returns False only if it should have been saved and could not be."""
     posted = {k: v["permalink"] for k, v in results.items() if "permalink" in v}
-    if not posted or meta.get("fixed"):
+    if (not posted and not release) or meta.get("fixed"):
         return True
     entry = {k: v for k, v in meta.items() if k != "fixed"}
     entry["posted"] = posted
+    if release and not posted:
+        entry["delivered"] = release
     failed = [k for k, v in results.items() if "error" in v]
     if failed:
         entry["failed"] = failed
@@ -569,7 +576,7 @@ def main():
     with open(os.path.join(OUT, "published.json"), "w", encoding="utf-8") as f:
         json.dump({**results, "stories": stories, **({"release": release} if release else {})},
                   f, ensure_ascii=False, indent=2)
-    saved = record(meta, results, hist_path, stories)
+    saved = record(meta, results, hist_path, stories, release)
     failed = new_failed or not saved
     return 1 if failed else 0    # red run -> GitHub emails you
 

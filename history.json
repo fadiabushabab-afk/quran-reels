@@ -1080,6 +1080,28 @@
   }
  },
  {
+  "date": "2026-11-28",
+  "surah": 13,
+  "start": 28,
+  "end": 29,
+  "group": 1,
+  "friday": false,
+  "title": "تفويض الأمر إلى الله",
+  "reciter": "shuraym",
+  "background": "video: 1000473823.mp4",
+  "seconds": 20.78,
+  "cover_ms": 1500,
+  "slot": "evening",
+  "posted": {},
+  "delivered": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-11-28-evening",
+  "failed": [
+   "instagram",
+   "facebook",
+   "tiktok"
+  ],
+  "note": "backfilled 29 Nov: posting failed (Meta API access blocked), reel delivered as a Release"
+ },
+ {
   "date": "2026-11-29",
   "surah": 3,
   "start": 173,
