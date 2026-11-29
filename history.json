@@ -1119,5 +1119,23 @@
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-11-29-morning"
   },
   "note": "background changed 29 Nov from 1000473823.mp4 (used the evening before); video replaced in the Release"
+ },
+ {
+  "date": "2026-11-29",
+  "surah": 103,
+  "start": 1,
+  "end": 3,
+  "group": 2,
+  "friday": false,
+  "title": "سورة العصر",
+  "reciter": "alafasy",
+  "background": "photo: bb4f2a9a1f4548e72ad8ed3cc9b1c964.jpg",
+  "seconds": 25.2,
+  "cover_ms": 6876,
+  "action": "احفظ هذه السورة أو راجِعها اليوم، واقرأ بها في صلاتك",
+  "slot": "evening",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-11-29-evening"
+  }
  }
 ]
