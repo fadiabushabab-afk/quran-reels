@@ -23,6 +23,8 @@ jobs:
           run-id: ${{ github.event.inputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: new
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Upload reel.mp4 and cover.jpg to the Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -34,7 +36,7 @@ jobs:
           # the cover is cut from the video at the reel's cover time (as publish.py does)
           meta=$(find new -name meta.json | head -1)
           ms=$( [ -n "$meta" ] && python3 -c "import json,sys; print(json.load(open(sys.argv[1])).get('cover_ms',2500))" "$meta" || echo 2500)
-          ffmpeg -y -loglevel error -ss "$(python3 -c "print(round($ms/1000,1))")" -i "$vid" -frames:v 1 -q:v 2 cover.jpg \
-            && files="$files cover.jpg"
+          ffmpeg -y -loglevel error -ss "$(python3 -c "print(round($ms/1000,1))")" -i "$vid" -frames:v 1 -q:v 2 cover.jpg
+          files="$files cover.jpg"
           gh release upload "$TAG" $files --clobber --repo "$GITHUB_REPOSITORY"
           echo "::notice::replaced $(basename -a $files | tr '\n' ' ')in $TAG"
