@@ -1078,5 +1078,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-11-28-morning"
   }
+ },
+ {
+  "date": "2026-11-29",
+  "surah": 3,
+  "start": 173,
+  "end": 174,
+  "group": 1,
+  "friday": false,
+  "title": "«حسبنا الله ونعم الوكيل»",
+  "reciter": "shuraym",
+  "background": "video: 1000473823.mp4",
+  "seconds": 27.73,
+  "cover_ms": 1500,
+  "action": "سلّم أمرًا يُقلقك إلى الله اليوم، وقل: حسبي الله ونعم الوكيل",
+  "slot": "morning",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-11-29-morning"
+  }
  }
 ]
