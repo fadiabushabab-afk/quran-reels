@@ -1137,5 +1137,70 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-11-29-evening"
   }
+ },
+ {
+  "date": "2026-11-30",
+  "surah": 87,
+  "start": 14,
+  "end": 19,
+  "group": 3,
+  "friday": false,
+  "title": "التذكير بالآخرة",
+  "reciter": "alafasy",
+  "background": "photo: c216582cca45ab993d8481131b4d4c76.jpg",
+  "seconds": 29.21,
+  "cover_ms": 1500,
+  "action": "اسأل نفسك الليلة: ماذا قدّمتُ اليوم لآخرتي؟",
+  "slot": "morning",
+  "too_long": [
+   [
+    59,
+    21,
+    24
+   ],
+   [
+    8,
+    2,
+    4
+   ],
+   [
+    57,
+    20,
+    23
+   ],
+   [
+    8,
+    45,
+    46
+   ],
+   [
+    67,
+    15,
+    18
+   ],
+   [
+    18,
+    27,
+    28
+   ],
+   [
+    25,
+    63,
+    66
+   ],
+   [
+    57,
+    7,
+    11
+   ],
+   [
+    14,
+    24,
+    27
+   ]
+  ],
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-11-30-morning"
+  }
  }
 ]
