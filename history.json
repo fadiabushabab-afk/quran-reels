@@ -1202,5 +1202,35 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-11-30-morning"
   }
+ },
+ {
+  "date": "2026-11-30",
+  "surah": 14,
+  "start": 35,
+  "end": 36,
+  "group": 1,
+  "friday": false,
+  "title": "«واجنبني وبنيّ أن نعبد الأصنام»",
+  "reciter": "dussary",
+  "background": "photo: cbba06743fcfac05601ed7277512c382.jpg",
+  "seconds": 28.98,
+  "cover_ms": 1500,
+  "action": "أعِد قراءة هذه الآيات بتدبّر، واختر منها كلمةً تعيش بها يومك",
+  "slot": "evening",
+  "too_long": [
+   [
+    21,
+    83,
+    84
+   ],
+   [
+    21,
+    87,
+    88
+   ]
+  ],
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-11-30-evening"
+  }
  }
 ]
