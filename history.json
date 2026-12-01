@@ -1250,5 +1250,35 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-01-morning"
   }
+ },
+ {
+  "date": "2026-12-01",
+  "surah": 7,
+  "start": 23,
+  "end": 23,
+  "group": 3,
+  "friday": false,
+  "title": "دعاء آدم وحواء",
+  "reciter": "abdulbasit",
+  "background": "photo: cfd3f3b0d602d07d9fed4f93a919549b.jpg",
+  "seconds": 20.46,
+  "cover_ms": 1500,
+  "action": "اجعل هذا الدعاء من دعائك اليوم، وردّده في سجودك",
+  "slot": "evening",
+  "too_long": [
+   [
+    3,
+    26,
+    27
+   ],
+   [
+    16,
+    125,
+    128
+   ]
+  ],
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-01-evening"
+  }
  }
 ]
