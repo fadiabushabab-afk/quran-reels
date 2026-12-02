@@ -1328,5 +1328,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-02-evening"
   }
+ },
+ {
+  "date": "2026-12-02",
+  "surah": 2,
+  "start": 214,
+  "end": 214,
+  "group": 3,
+  "friday": false,
+  "title": "«ألا إن نصر الله قريب»",
+  "reciter": "alafasy",
+  "background": "photo: d856c29ace1421fb4d34e10f6761c58a.jpg",
+  "seconds": 34.78,
+  "cover_ms": 1500,
+  "action": "إن أهمّك شيء اليوم فتذكّر هذه الآيات، وقل: إنا لله وإنا إليه راجعون",
+  "slot": "evening",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-02-evening"
+  }
  }
 ]
