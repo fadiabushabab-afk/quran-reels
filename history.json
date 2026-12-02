@@ -1310,5 +1310,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-02-morning"
   }
+ },
+ {
+  "date": "2026-12-02",
+  "surah": 103,
+  "start": 1,
+  "end": 3,
+  "group": 2,
+  "friday": false,
+  "title": "سورة العصر",
+  "reciter": "qatami",
+  "background": "photo: d6dcd6cc2aed0d1abbaf258bd7681b7c.jpg",
+  "seconds": 18.0,
+  "cover_ms": 3865,
+  "action": "احفظ هذه السورة أو راجِعها اليوم، واقرأ بها في صلاتك",
+  "slot": "evening",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-02-evening"
+  }
  }
 ]
