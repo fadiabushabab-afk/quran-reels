@@ -1280,5 +1280,35 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-01-evening"
   }
+ },
+ {
+  "date": "2026-12-02",
+  "surah": 5,
+  "start": 118,
+  "end": 118,
+  "group": 1,
+  "friday": false,
+  "title": "«إن تعذبهم فإنهم عبادك»",
+  "reciter": "husary",
+  "background": "photo: d13c0a7df7566d4612bd7f506591bc98.jpg",
+  "seconds": 22.88,
+  "cover_ms": 1500,
+  "action": "أعِد قراءة هذه الآيات بتدبّر، واختر منها كلمةً تعيش بها يومك",
+  "slot": "morning",
+  "too_long": [
+   [
+    3,
+    133,
+    136
+   ],
+   [
+    7,
+    117,
+    122
+   ]
+  ],
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-02-morning"
+  }
  }
 ]
