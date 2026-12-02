@@ -11,7 +11,7 @@ Makes a daily 1080x1920 Quran video.
   (manual runs choose the slot and can add "force" to override). Each history entry carries
   `slot` (`morning` / `evening`; older entries without it are evening). To go back to one a day,
   delete the two morning `cron` lines (`7 5 …` and `37 6 …`) in `.github/workflows/daily-reel.yml`.
-- **Length:** weekday reels are at most 30 s (since 5 Nov 2026; was 60 s), comforting and short passages are tried first (`COMFORT` in `passages.py`) (Fridays up to ~3 min for Al-Kahf; on Facebook these go out as a regular Page video,
+- **Length:** weekday reels are at most 60 s (raised from 30 s on 2 Dec 2026 to carry more Quran; 30 s from 5 Nov, 60 s before), comforting and short passages are tried first (`COMFORT` in `passages.py`) (Fridays up to ~3 min for Al-Kahf; on Facebook these go out as a regular Page video,
   since Facebook Reels stop at 90 s). A longer passage is posted one complete ruku' section at a time (the
   traditional thematic divisions of the mushaf), continuing with the next section the next time
   the passage comes round. A passage with no section short enough is skipped.

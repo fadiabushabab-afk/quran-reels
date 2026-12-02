@@ -154,7 +154,7 @@ def group_of(entry):
     return None
 
 
-def daily_candidates(rng, history, today):
+def daily_candidates(rng, history, today, max_sec=60):
     """Fridays: first/last ten verses of Al-Kahf (alternating).
     Other days: rotate groups 1 (virtue) -> 2 (short surah) -> 3 (thematic)."""
     if today.weekday() == 4:                       # Friday
@@ -171,7 +171,11 @@ def daily_candidates(rng, history, today):
     first = order_candidates(rng, history, [p for p in weekday if p[5] == nxt])
     rest = [p for p in order_candidates(rng, history, weekday) if p[5] != nxt]
     # passages found too long on an earlier day go last (still tried, e.g. with a faster reciter)
-    too = {tuple(x) for h in history for x in h.get("too_long", [])}
+    # Only verdicts made under the same or a longer limit count: when the limit is raised
+    # (30 s -> 60 s on 2 Dec 2026), passages that did not fit before are tried again.
+    # Entries without "max_sec" were recorded under the old 30 s limit.
+    too = {tuple(x) for h in history if h.get("max_sec", 30) >= max_sec
+           for x in h.get("too_long", [])}
     return prefer_short(first, history, too) + prefer_short(rest, history, too), nxt
 
 
@@ -197,16 +201,18 @@ def trending():
 
 
 def prefer_short(lst, history, too=()):
-    """Passages found too long on an earlier day last; within the same freshness (never used before / already used), comforting passages first,
-    then short ones (6 verses or fewer, likely to fit the 30-second format), then the rest.
+    """Passages found too long on an earlier day last; never-used passages before used ones.
+    Among never-used passages: trending, then comforting, then short ones (6 verses or fewer) first.
+    Among used passages: strictly least recently used first, so a short surah such as Al-Asr
+    cannot jump the queue and repeat within days (it went out 4 times in 8 days under the old order).
     Python's sort is stable, so the random / least-recently-used order is kept inside each band."""
     used = {passage_key(h) for h in history}
     hot = trending()
     return sorted(lst, key=lambda p: (p[:3] in too,
                                       p[:3] in used,
-                                      p[:3] not in hot,      # trending (trends.json) first
-                                      p[:3] not in COMFORT,
-                                      p[2] - p[1] + 1 > 6))
+                                      p[:3] in used or p[:3] not in hot,      # trending (trends.json) first
+                                      p[:3] in used or p[:3] not in COMFORT,
+                                      p[:3] in used or p[2] - p[1] + 1 > 6))
 
 
 def build_passage(surah, start, end, reciter_key, tmp, max_sec):
@@ -288,7 +294,7 @@ def choose(rng, history, reciter_arg, tmp, max_sec, fixed=None, today=None):
     then the passage's complete ruku' sections (next unused section first); then the next passage.
     Returns (passage, title, reciter, verses, seconds, section or None)."""
     keys = list(RECITERS)
-    candidates = [fixed] if fixed else daily_candidates(rng, history, today)[0]
+    candidates = [fixed] if fixed else daily_candidates(rng, history, today, max_sec)[0]
     for p in candidates[:60]:
         surah, start, end = p[0], p[1], p[2]
         title = p[3] if len(p) > 3 else ""
@@ -819,7 +825,7 @@ def main():
     ap.add_argument("--out", default=os.path.join(HERE, "out"))
     ap.add_argument("--reciter", default="random", help="key from RECITERS, or 'random'")
     ap.add_argument("--surah", type=int); ap.add_argument("--start", type=int); ap.add_argument("--end", type=int)
-    ap.add_argument("--max-sec", type=float, default=30,
+    ap.add_argument("--max-sec", type=float, default=60,
                     help="longest video; longer passages are posted one complete section at a time")
     ap.add_argument("--friday-max-sec", type=float, default=175,
                     help="Fridays: the ten verses of Al-Kahf are kept whole (Instagram only if > 90 s)")
@@ -908,6 +914,7 @@ def main():
             meta["part_of"] = list(p[:3])
         if TOO_LONG and not args.surah:
             meta["too_long"] = TOO_LONG
+            meta["max_sec"] = max_sec
         # history.json is written by publish.py, only after something was actually posted
         with open(os.path.join(args.out, "meta.json"), "w", encoding="utf-8") as f:
             json.dump(meta, f, ensure_ascii=False, indent=2)
