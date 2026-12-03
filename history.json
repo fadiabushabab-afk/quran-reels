@@ -1372,5 +1372,31 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-03-morning"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "surah": 97,
+  "start": 1,
+  "end": 5,
+  "group": 2,
+  "friday": false,
+  "title": "سورة القدر",
+  "reciter": "rifai",
+  "background": "photo: e549b67765226dd5ba0c8dcbda79b800.jpg",
+  "seconds": 34.07,
+  "cover_ms": 5490,
+  "action": "احفظ هذه السورة أو راجِعها اليوم، واقرأ بها في صلاتك",
+  "slot": "evening",
+  "too_long": [
+   [
+    93,
+    1,
+    11
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-03-evening"
+  }
  }
 ]
