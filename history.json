@@ -1346,5 +1346,31 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-02-evening"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "surah": 3,
+  "start": 8,
+  "end": 9,
+  "group": 1,
+  "friday": false,
+  "title": "دعاء الثبات",
+  "reciter": "minshawy",
+  "background": "photo: e0a1fdbba240e8669805ebc0b9da3444.jpg",
+  "seconds": 34.07,
+  "cover_ms": 1500,
+  "action": "اجعل هذا الدعاء من دعائك اليوم، وردّده في سجودك",
+  "slot": "morning",
+  "too_long": [
+   [
+    39,
+    53,
+    55
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-03-morning"
+  }
  }
 ]
