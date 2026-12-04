@@ -221,6 +221,20 @@ jobs:
           path: out/
           retention-days: 14
 
+      - name: Replace the day's release files (re-made reel; type "remake" in the platforms box)
+        if: github.event.inputs.platforms == 'remake'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, publish
+          meta = json.load(open("out/meta.json", encoding="utf-8"))
+          caption = open("out/caption.txt", encoding="utf-8").read().strip()
+          url = publish.release_reel(meta, caption, "**Ready to post by hand** — not posted automatically.")
+          print(meta.get("reciter"), meta.get("seconds"), url)
+          raise SystemExit(0 if url else 1)
+          PY
+
       - name: Publish to Instagram / Facebook (reel + story)
         id: pub
         if: github.event_name == 'schedule' || github.event.inputs.publish == 'true' || github.event.inputs.auto == 'true'
