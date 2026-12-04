@@ -1398,5 +1398,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-03-evening"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "surah": 18,
+  "start": 1,
+  "end": 10,
+  "group": 1,
+  "friday": true,
+  "title": "أول عشر آيات من سورة الكهف",
+  "reciter": "abdulbasit",
+  "background": "photo: f3b5d30bd65d9f90613270db78b98562.jpg",
+  "seconds": 144.18,
+  "cover_ms": 5832,
+  "action": "أكثِر من الصلاة على النبي ﷺ في يوم الجمعة",
+  "slot": "evening",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-04-evening"
+  }
  }
 ]
