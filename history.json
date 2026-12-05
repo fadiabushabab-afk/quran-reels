@@ -1416,5 +1416,31 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-04-evening"
   }
+ },
+ {
+  "date": "2026-12-05",
+  "surah": 12,
+  "start": 86,
+  "end": 87,
+  "group": 3,
+  "friday": false,
+  "title": "الرجاء بعد الحزن",
+  "reciter": "ayyoub",
+  "background": "photo: f788a61c484bf7e1ecbb69bc5b123f70.jpg",
+  "seconds": 40.32,
+  "cover_ms": 1500,
+  "action": "إن أهمّك شيء اليوم فتذكّر هذه الآيات، وقل: إنا لله وإنا إليه راجعون",
+  "slot": "morning",
+  "too_long": [
+   [
+    2,
+    216,
+    217
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-05-morning"
+  }
  }
 ]
