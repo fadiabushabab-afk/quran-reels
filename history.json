@@ -1460,5 +1460,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-05-evening"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "surah": 109,
+  "start": 1,
+  "end": 6,
+  "group": 2,
+  "friday": false,
+  "title": "سورة الكافرون",
+  "reciter": "budair",
+  "background": "photo: 308fd4a834618913f99ff8d4c3510f54.jpg",
+  "seconds": 42.86,
+  "cover_ms": 4465,
+  "action": "احفظ هذه السورة أو راجِعها اليوم، واقرأ بها في صلاتك",
+  "slot": "morning",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-06-morning"
+  }
  }
 ]
