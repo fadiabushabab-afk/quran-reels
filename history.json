@@ -1478,5 +1478,31 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-06-morning"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "surah": 9,
+  "start": 128,
+  "end": 129,
+  "group": 3,
+  "friday": false,
+  "title": "«حسبي الله لا إله إلا هو»",
+  "reciter": "shaatree",
+  "background": "photo: 1454c43275d6f20079644949d1232fc3.jpg",
+  "seconds": 36.95,
+  "cover_ms": 1500,
+  "action": "سلّم أمرًا يُقلقك إلى الله اليوم، وقل: حسبي الله ونعم الوكيل",
+  "slot": "evening",
+  "too_long": [
+   [
+    3,
+    139,
+    142
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-06-evening"
+  }
  }
 ]
