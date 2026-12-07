@@ -41,7 +41,6 @@ RECITERS = {
     "shuraym":    ("Saood_ash-Shuraym_128kbps", "سعود الشريم"),
     "dussary":    ("Yasser_Ad-Dussary_128kbps", "ياسر الدوسري"),
     # added Nov 2026: high-quality (128/192 kbps) Hafs murattal recitations on everyayah.com
-    "basfar":     ("Abdullah_Basfar_192kbps", "عبد الله بصفر"),
     "shaatree":   ("Abu_Bakr_Ash-Shaatree_128kbps", "أبو بكر الشاطري"),
     "ajamy":      ("Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net", "أحمد بن علي العجمي"),
     "rifai":      ("Hani_Rifai_192kbps", "هاني الرفاعي"),
