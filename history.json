@@ -1522,5 +1522,41 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-07-morning"
   }
+ },
+ {
+  "date": "2026-12-07",
+  "surah": 104,
+  "start": 1,
+  "end": 9,
+  "group": 2,
+  "friday": false,
+  "title": "سورة الهمزة",
+  "reciter": "basfar",
+  "background": "photo: 4ee6ca9c6f35d91142cd39d13c7a3a0c.jpg",
+  "seconds": 56.22,
+  "cover_ms": 7044,
+  "action": "احفظ هذه السورة أو راجِعها اليوم، واقرأ بها في صلاتك",
+  "slot": "evening",
+  "too_long": [
+   [
+    89,
+    1,
+    30
+   ],
+   [
+    82,
+    1,
+    19
+   ],
+   [
+    83,
+    1,
+    36
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-07-evening"
+  }
  }
 ]
