@@ -99,6 +99,13 @@ jobs:
             *) slot=evening; from=18; until=24; [ "$dow" = "5" ] && from=9 ;;
           esac
           echo "slot=$slot" >> "$GITHUB_OUTPUT"
+          # Morning reel paused since 7 Dec 2026 (user: "stop morning reel until I ask for it").
+          # Blocks every automatic morning run (GitHub schedule, watchdog and external scheduler).
+          # A manual run with slot=morning still works. Set repository variable MORNING_REEL=true to resume.
+          if [ "$slot" = "morning" ] && [ "${{ vars.MORNING_REEL }}" != "true" ]; then
+            echo "::notice title=Morning reel paused::set repository variable MORNING_REEL=true to resume"
+            echo "go=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           # GitHub can start a scheduled run hours late. A run that lands after midnight would
           # post the NEXT day's reel early (16 Nov: the 21:07 check ran at 01:43), and a morning
           # run that starts in the evening would post next to the evening reel. So a scheduled
