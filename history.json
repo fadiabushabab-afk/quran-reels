@@ -1558,5 +1558,31 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-07-evening"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "surah": 12,
+  "start": 100,
+  "end": 100,
+  "group": 3,
+  "friday": false,
+  "title": "تمام النعمة",
+  "reciter": "alafasy",
+  "background": "photo: 014374cb9109d3c79b5da9389dd2fdad.jpg",
+  "seconds": 59.93,
+  "cover_ms": 1500,
+  "action": "اكتب ثلاث نِعَم أنعم الله بها عليك، واحمده عليها",
+  "slot": "evening",
+  "too_long": [
+   [
+    11,
+    88,
+    90
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-08-evening"
+  }
  }
 ]
