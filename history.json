@@ -1602,5 +1602,36 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-09-evening"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "surah": 101,
+  "start": 1,
+  "end": 11,
+  "group": 2,
+  "friday": false,
+  "title": "سورة القارعة",
+  "reciter": "abdulbasit",
+  "background": "video: 189692-886572510_medium.mp4",
+  "seconds": 56.49,
+  "cover_ms": 5521,
+  "action": "احفظ هذه السورة أو راجِعها اليوم، واقرأ بها في صلاتك",
+  "slot": "evening",
+  "too_long": [
+   [
+    56,
+    1,
+    96
+   ],
+   [
+    86,
+    1,
+    17
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-10-evening"
+  }
  }
 ]
