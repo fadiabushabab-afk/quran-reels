@@ -117,10 +117,8 @@ def speech_end(path, drop_db=8.0, grace=0.13):
             # pitched, with its energy low in the spectrum - while a breath is unpitched hiss.
             # Keep every such frame that follows (a few short dips allowed).
             j, miss, last = t, 0, t
-            # (Al-Qatami 7:201 "مبصرونْ": the held ن measured harm 0.45-0.65, tilt 6-11 dB, so
-            # the limits are set a little wider than the vowel's; a breath stays unpitched hiss)
-            while j < stop and miss <= 6:
-                nasal = sm[j] > level - 34 and harm[j] >= 0.45 and tilt[j] > 5 and sib[j] < 2
+            while j < stop and miss <= 4:
+                nasal = sm[j] > level - 32 and harm[j] >= 0.5 and tilt[j] > 8 and sib[j] < 2
                 if nasal:
                     last, miss = j + 1, 0
                 else:
@@ -159,7 +157,7 @@ def profile(src, last_sec=2.0):
     return "\n".join(rows)
 
 
-def trim_end(src, dst, fade=0.18):
+def trim_end(src, dst, fade=0.10):
     """Write dst = src cut at the end of the voice with a short fade-out. Returns the new
     duration, or None if src was left as it is."""
     end = speech_end(src)
