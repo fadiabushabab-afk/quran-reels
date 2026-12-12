@@ -1651,5 +1651,41 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-11-evening"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "surah": 7,
+  "start": 199,
+  "end": 199,
+  "group": 3,
+  "friday": false,
+  "title": "التواضع وحسن الخلق",
+  "reciter": "qatami",
+  "background": "video: 228847.mp4",
+  "seconds": 7.73,
+  "cover_ms": 1500,
+  "action": "قل اليوم كلمة طيبة لمن يحتاجها، واجتنب الغيبة",
+  "slot": "evening",
+  "too_long": [
+   [
+    6,
+    151,
+    153
+   ],
+   [
+    57,
+    7,
+    11
+   ],
+   [
+    57,
+    20,
+    23
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-12-evening"
+  }
  }
 ]
