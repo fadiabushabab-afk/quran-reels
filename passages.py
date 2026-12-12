@@ -268,7 +268,7 @@ PASSAGES = [
     (4, 135, 136, "آداب العدل والإحسان", None, 3, None),
     (4, 110, 112, "التوبة والرجاء", None, 3, None),
     (6, 151, 153, "الوصايا الجامعة", None, 3, None),
-    (7, 199, 199, "التواضع وحسن الخلق", None, 3, None),        # document reads "199–" with no end; 199 used
+    (7, 199, 201, "التواضع وحسن الخلق", None, 3, None),        # document reads "199–" with no end; 199–201 (complete thought)
     (7, 23, 23, "دعاء آدم وحواء", None, 3, None),
     (7, 55, 56, "إصلاح الأرض والدعاء", None, 3, None),
     (7, 151, 151, "دعاء موسى", None, 3, None),

@@ -404,7 +404,7 @@ def deliver_manual(meta, caption, hist_path, done, force):
     if done and not force:
         print(f"::notice title=Already delivered::this slot's reel ({done[-1].get('title')}) is already out today")
         return 0
-    if meta.get("fixed"):
+    if meta.get("fixed") and not force:   # a forced fixed-passage run replaces today's Release
         print("::notice title=Test run::not delivered (fixed passage)")
         return 0
     if not os.environ.get("GITHUB_REPOSITORY"):
