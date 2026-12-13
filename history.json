@@ -1687,5 +1687,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-12-evening"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "surah": 21,
+  "start": 87,
+  "end": 88,
+  "group": 1,
+  "friday": false,
+  "title": "دعاء يونس",
+  "reciter": "rifai",
+  "background": "photo: 3403642dcc9763ccdef2c37ec38ac967.jpg",
+  "seconds": 36.28,
+  "cover_ms": 1500,
+  "action": "اجعل هذا الدعاء من دعائك اليوم، وردّده في سجودك",
+  "slot": "evening",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-13-evening"
+  }
  }
 ]
