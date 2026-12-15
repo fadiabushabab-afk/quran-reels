@@ -1736,5 +1736,31 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-14-evening"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "surah": 7,
+  "start": 151,
+  "end": 151,
+  "group": 3,
+  "friday": false,
+  "title": "دعاء موسى",
+  "reciter": "ajamy",
+  "background": "photo: 15d268727ff9f80edb44cd0fb7ebc48f.jpg",
+  "seconds": 12.77,
+  "cover_ms": 1500,
+  "action": "اجعل هذا الدعاء من دعائك اليوم، وردّده في سجودك",
+  "slot": "evening",
+  "too_long": [
+   [
+    14,
+    24,
+    27
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-15-evening"
+  }
  }
 ]
