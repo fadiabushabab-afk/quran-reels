@@ -1762,5 +1762,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-15-evening"
   }
+ },
+ {
+  "date": "2026-12-16",
+  "surah": 2,
+  "start": 155,
+  "end": 157,
+  "group": 1,
+  "friday": false,
+  "title": "الصبر والاسترجاع عند المصيبة",
+  "reciter": "ayyoub",
+  "background": "photo: 24042d46339854d4cfb7c67683b2f3ba.jpg",
+  "seconds": 58.35,
+  "cover_ms": 1500,
+  "action": "إن أهمّك شيء اليوم فتذكّر هذه الآيات، وقل: إنا لله وإنا إليه راجعون",
+  "slot": "evening",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-16-evening"
+  }
  }
 ]
