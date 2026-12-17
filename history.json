@@ -1780,5 +1780,41 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-16-evening"
   }
+ },
+ {
+  "date": "2026-12-17",
+  "surah": 99,
+  "start": 1,
+  "end": 8,
+  "group": 2,
+  "friday": false,
+  "title": "سورة الزلزلة",
+  "reciter": "ajamy",
+  "background": "video: 364472_medium.mp4",
+  "seconds": 45.13,
+  "cover_ms": 3895,
+  "action": "احفظ هذه السورة أو راجِعها اليوم، واقرأ بها في صلاتك",
+  "slot": "evening",
+  "too_long": [
+   [
+    98,
+    1,
+    8
+   ],
+   [
+    100,
+    1,
+    11
+   ],
+   [
+    55,
+    1,
+    78
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-17-evening"
+  }
  }
 ]
