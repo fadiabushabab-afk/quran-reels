@@ -260,6 +260,10 @@ TOO_LONG = []          # passages tried in this run that did not fit (saved in h
 
 BAD_RECITERS = set()   # reciters whose audio could not be downloaded in this run
 
+# reciters whose verse-1 audio file already starts with the basmala: never used for a passage
+# that opens a surah (user's choice, 18 Dec 2026), so the basmala is not heard twice
+BASMALA_IN_VERSE1 = {"ajamy"}
+
 
 def try_build(surah, start, end, rk, tmp, max_sec, strict=True):
     """build_passage, but a reciter whose audio is missing or unreachable is skipped (and not
@@ -267,6 +271,11 @@ def try_build(surah, start, end, rk, tmp, max_sec, strict=True):
     With strict, a reciter whose file for any verse of this passage is cut short at the
     source (the last letter chopped off) is skipped for this passage only."""
     if rk in BAD_RECITERS:
+        return False, None
+    if rk in BASMALA_IN_VERSE1 and start == 1 and surah not in (1, 9):
+        # this recording already has the basmala inside verse 1's file, so with the basmala the
+        # reel adds in front it was heard twice (17 and 18 Dec 2026); keep it off surah openings
+        print(f"::notice title=Reciter skipped for this passage::{rk}: not used for passages that open a surah")
         return False, None
     try:
         res = build_passage(surah, start, end, rk, tmp, max_sec)
