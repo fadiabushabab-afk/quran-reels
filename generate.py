@@ -872,7 +872,8 @@ def main():
             fixed = match[0] if match else (args.surah, st, en, "", None, None, None)
         today = (datetime.date.fromisoformat(args.date) if args.date
                  else datetime.datetime.now(ZoneInfo("Asia/Baghdad")).date())
-        friday = today.weekday() == 4 and not args.surah
+        # a re-run of the Friday Al-Kahf reel by hand keeps the Friday length limit
+        friday = today.weekday() == 4 and (not args.surah or args.surah == 18)
         max_sec = args.friday_max_sec if friday else args.max_sec
         p, title, rk, verses, _, section = choose(rng, history, args.reciter, tmp, max_sec, fixed, today)
         reciter_ar = RECITERS[rk][1]
