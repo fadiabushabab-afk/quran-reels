@@ -1834,5 +1834,31 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-18-evening"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "surah": 59,
+  "start": 21,
+  "end": 24,
+  "group": 3,
+  "friday": false,
+  "title": "تنزيه الله والتسبيح",
+  "reciter": "maher",
+  "background": "photo: 4a366636c2223871c22928711eeeb622.jpg",
+  "seconds": 60.11,
+  "cover_ms": 1500,
+  "action": "اذكر الله خمس دقائق اليوم بعيدًا عن هاتفك",
+  "slot": "evening",
+  "too_long": [
+   [
+    39,
+    2,
+    6
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-19-evening"
+  }
  }
 ]
