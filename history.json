@@ -1878,5 +1878,81 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-20-evening"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "surah": 75,
+  "start": 31,
+  "end": 40,
+  "group": 2,
+  "friday": false,
+  "title": "من سورة القيامة",
+  "reciter": "bukhatir",
+  "background": "photo: 645a6d5d24884906718a48a29ed55f71.jpg",
+  "seconds": 49.37,
+  "cover_ms": 1500,
+  "action": "اسأل نفسك الليلة: ماذا قدّمتُ اليوم لآخرتي؟",
+  "slot": "evening",
+  "part_of": [
+   75,
+   1,
+   40
+  ],
+  "too_long": [
+   [
+    76,
+    1,
+    31
+   ],
+   [
+    95,
+    1,
+    8
+   ],
+   [
+    90,
+    1,
+    20
+   ],
+   [
+    91,
+    1,
+    15
+   ],
+   [
+    79,
+    1,
+    46
+   ],
+   [
+    88,
+    1,
+    26
+   ],
+   [
+    87,
+    1,
+    19
+   ],
+   [
+    80,
+    1,
+    42
+   ],
+   [
+    78,
+    1,
+    40
+   ],
+   [
+    84,
+    1,
+    25
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-21-evening"
+  }
  }
 ]
