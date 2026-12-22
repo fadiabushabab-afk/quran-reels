@@ -1954,5 +1954,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-21-evening"
   }
+ },
+ {
+  "date": "2026-12-22",
+  "surah": 16,
+  "start": 125,
+  "end": 128,
+  "group": 3,
+  "friday": false,
+  "title": "الدعوة بالحكمة",
+  "reciter": "maher",
+  "background": "photo: 662b3fb6beabc3a28dfaf905c18bd3cb.jpg",
+  "seconds": 47.17,
+  "cover_ms": 1500,
+  "action": "أعِد قراءة هذه الآيات بتدبّر، واختر منها كلمةً تعيش بها يومك",
+  "slot": "evening",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-22-evening"
+  }
  }
 ]
