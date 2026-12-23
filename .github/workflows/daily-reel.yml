@@ -221,6 +221,26 @@ jobs:
           fi
           cat out/caption.txt
 
+      - name: Record reciters that failed the clarity check
+        # real runs only: test runs never count against a reciter
+        if: >-
+          always() && steps.gen.outcome != 'skipped' &&
+          (github.event_name == 'schedule' || github.event.inputs.publish == 'true' || github.event.inputs.auto == 'true')
+        continue-on-error: true
+        run: |
+          [ -f out/clarity_new.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin "${{ github.ref_name }}" && git reset -q --hard FETCH_HEAD
+            python clarity.py record out/clarity_new.json
+            git add clarity.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "clarity: reciter rejected [skip ci]"
+            git push -q origin HEAD:"${{ github.ref_name }}" && exit 0
+          done
+          echo "::warning title=Clarity record not saved::could not push clarity.json"
+
       - name: Save video as a downloadable artifact
         uses: actions/upload-artifact@v6
         with:

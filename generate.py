@@ -24,7 +24,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from passages import PASSAGES, FRIDAY, COMFORT
 from zoneinfo import ZoneInfo
-import actions, audio_trim, bgstyles, motion
+import actions, audio_trim, bgstyles, clarity, motion
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 1080, 1920
@@ -265,6 +265,32 @@ BAD_RECITERS = set()   # reciters whose audio could not be downloaded in this ru
 BASMALA_IN_VERSE1 = {"ajamy"}
 
 
+REJECTED = []          # recitations that failed the clarity check in this run
+REJECT_LOG = None      # file the rejections are written to as they happen (set by main)
+
+
+def not_clear(rk, surah, start, end, verses, strict):
+    """True when this recitation must not be released. A reciter fixed by hand is only warned about."""
+    try:
+        why = clarity.problem([v["audio"] for v in verses])
+    except Exception as e:                      # never lose a reel over the check itself
+        print(f"::warning title=Clarity check skipped::{e}")
+        return False
+    if not why:
+        return False
+    msg = f"{rk} on {surah}:{start}-{end} is {why}"
+    if not strict:
+        print(f"::warning title=Recitation not clear::{msg} (reciter was fixed by hand, kept)")
+        return False
+    print(f"::notice title=Reciter skipped, not clear::{msg}; using another reciter")
+    REJECTED.append({"date": TODAY.isoformat(), "reciter": rk, "surah": surah,
+                     "start": start, "end": end, "reason": why})
+    if REJECT_LOG:
+        with open(REJECT_LOG, "w", encoding="utf-8") as f:
+            json.dump(REJECTED, f, ensure_ascii=False, indent=1)
+    return True
+
+
 def try_build(surah, start, end, rk, tmp, max_sec, strict=True):
     """build_passage, but a reciter whose audio is missing or unreachable is skipped (and not
     tried again this run) instead of failing the whole reel. Returns (audio_ok, result).
@@ -288,6 +314,8 @@ def try_build(surah, start, end, rk, tmp, max_sec, strict=True):
                     print(f"::notice title=Reciter skipped for this passage::{msg}; using another reciter")
                     return False, None
                 print(f"::warning title=Verse audio cut short::{msg} (reciter was fixed, kept)")
+            if not_clear(rk, surah, start, end, res[0], strict):
+                return False, None
         return True, res
     except RuntimeError as e:
         if "everyayah.com" not in str(e):
@@ -301,7 +329,12 @@ def choose(rng, history, reciter_arg, tmp, max_sec, fixed=None, today=None):
     """Pick passage + reciter. If the recitation is longer than max_sec, try another reciter;
     then the passage's complete ruku' sections (next unused section first); then the next passage.
     Returns (passage, title, reciter, verses, seconds, section or None)."""
-    keys = list(RECITERS)
+    global TODAY
+    TODAY = today or datetime.datetime.now(ZoneInfo("Asia/Baghdad")).date()
+    gone = clarity.removed(clarity.merge(clarity.load(), REJECTED), TODAY)
+    if gone:
+        print(f"::notice title=Reciters removed (not clear too often)::{', '.join(sorted(gone))}")
+    keys = [k for k in RECITERS if k not in gone]
     candidates = [fixed] if fixed else daily_candidates(rng, history, today, max_sec)[0]
     for p in candidates[:60]:
         surah, start, end = p[0], p[1], p[2]
@@ -322,6 +355,8 @@ def choose(rng, history, reciter_arg, tmp, max_sec, fixed=None, today=None):
                 return p, title, rk, res[0], res[1], None
             print(f"  {surah}:{start}-{end} too long with {rk}, trying another", file=sys.stderr)
         order = tried
+        if not tried:              # nobody's audio was usable: not a length problem
+            continue
         secs = sections_of(surah, start, end)
         if not secs:
             TOO_LONG.append(list(p[:3]))
@@ -858,6 +893,8 @@ def main():
     tmp = tempfile.mkdtemp(prefix="qr_")
     try:
         history = load_history(args.history)
+        global REJECT_LOG
+        REJECT_LOG = os.path.join(args.out, "clarity_new.json")
         fixed = None
         if args.verses:
             sv, _, rg = args.verses.partition(":")
