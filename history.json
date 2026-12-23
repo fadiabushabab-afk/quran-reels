@@ -1972,5 +1972,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-22-evening"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "surah": 21,
+  "start": 83,
+  "end": 84,
+  "group": 1,
+  "friday": false,
+  "title": "دعاء أيوب",
+  "reciter": "shaatree",
+  "background": "photo: 6fd3a39c6550b3c6390538527817a6f2.jpg",
+  "seconds": 33.29,
+  "cover_ms": 1500,
+  "action": "اجعل هذا الدعاء من دعائك اليوم، وردّده في سجودك",
+  "slot": "evening",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-23-evening"
+  }
  }
 ]
