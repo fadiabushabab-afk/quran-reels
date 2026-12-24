@@ -1990,5 +1990,51 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-23-evening"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "surah": 102,
+  "start": 1,
+  "end": 8,
+  "group": 2,
+  "friday": false,
+  "title": "سورة التكاثر",
+  "reciter": "minshawy",
+  "background": "photo: 7845b62ee13ff45b7a6fc422ad31f6df.jpg",
+  "seconds": 49.85,
+  "cover_ms": 6413,
+  "action": "احفظ هذه السورة أو راجِعها اليوم، واقرأ بها في صلاتك",
+  "slot": "evening",
+  "too_long": [
+   [
+    74,
+    1,
+    56
+   ],
+   [
+    85,
+    1,
+    22
+   ],
+   [
+    50,
+    1,
+    45
+   ],
+   [
+    81,
+    1,
+    29
+   ],
+   [
+    92,
+    1,
+    21
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-24-evening"
+  }
  }
 ]
