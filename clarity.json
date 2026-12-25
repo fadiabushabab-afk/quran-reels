@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "date": "2026-12-25",
+  "reciter": "ajamy",
+  "surah": 18,
+  "start": 101,
+  "end": 110,
+  "reason": "clipped (0.28% of samples)"
+ },
+ {
+  "date": "2026-12-25",
+  "reciter": "qatami",
+  "surah": 18,
+  "start": 101,
+  "end": 110,
+  "reason": "clipped (0.78% of samples)"
+ }
+]
