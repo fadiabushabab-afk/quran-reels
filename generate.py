@@ -49,7 +49,6 @@ RECITERS = {
     "ayyoub":     ("Muhammad_Ayyoub_128kbps", "محمد أيوب"),
     "qatami":     ("Nasser_Alqatami_128kbps", "ناصر القطامي"),
     "bukhatir":   ("Salaah_AbdulRahman_Bukhatir_128kbps", "صلاح بو خاطر"),
-    "budair":     ("Salah_Al_Budair_128kbps", "صلاح البدير"),
 }
 
 # number of verses per surah (Hafs)
