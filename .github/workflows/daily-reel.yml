@@ -42,6 +42,9 @@ on:
       verses:
         description: "Test only: a specific passage, e.g. 2:255 (empty = normal rotation; never recorded)"
         default: ""
+      max_sec:
+        description: "With verses only: longest video in seconds (empty = 60)"
+        default: ""
       retry_of:
         description: "Automatic retries only (leave empty): id of the failed run"
         default: ""
@@ -210,6 +213,7 @@ jobs:
                              ${{ github.event.inputs.date && format('--date {0}', github.event.inputs.date) || '' }} \
                              ${{ github.event.inputs.background && format('--bg-file {0}', github.event.inputs.background) || '' }} \
                              ${{ github.event.inputs.verses && format('--verses {0}', github.event.inputs.verses) || '' }} \
+                             ${{ github.event.inputs.verses && github.event.inputs.max_sec && format('--max-sec {0}', github.event.inputs.max_sec) || '' }} \
                              --slot "${{ needs.guard.outputs.slot || 'evening' }}" \
                              --handle "${{ vars.HANDLE || '@quran_reflections_waqf' }}" 2> err.txt
           code=$?
