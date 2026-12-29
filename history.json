@@ -2116,5 +2116,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-28-evening"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "surah": 2,
+  "start": 285,
+  "end": 286,
+  "group": 1,
+  "friday": false,
+  "title": "آخر آيتين من سورة البقرة",
+  "reciter": "sudais",
+  "background": "photo: 9135f32f4225c18e785618616f64dcab.jpg",
+  "seconds": 69.24,
+  "cover_ms": 1500,
+  "action": "اقرأ آخر آيتين من سورة البقرة الليلة",
+  "slot": "evening",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-29-evening"
+  }
  }
 ]
