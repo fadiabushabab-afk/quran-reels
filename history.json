@@ -2134,5 +2134,31 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-29-evening"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "surah": 110,
+  "start": 1,
+  "end": 3,
+  "group": 2,
+  "friday": false,
+  "title": "سورة النصر",
+  "reciter": "bukhatir",
+  "background": "photo: 95478ba93b40f1b1cd3bf753fb231538.jpg",
+  "seconds": 24.73,
+  "cover_ms": 5358,
+  "action": "احفظ هذه السورة أو راجِعها اليوم، واقرأ بها في صلاتك",
+  "slot": "evening",
+  "too_long": [
+   [
+    73,
+    1,
+    20
+   ]
+  ],
+  "max_sec": 60,
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2026-12-30-evening"
+  }
  }
 ]
