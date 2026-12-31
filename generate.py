@@ -766,17 +766,17 @@ HOOKS = {
 
 # Caption opening written for one passage on one date; every other day uses HOOKS.
 OCCASION_HOOKS = {
-    ("2026-12-31", 59, 18, 20): """⏳ عامٌ كامل طُويت صفحاته… بكل ما كتبناه فيها.
+    ("2026-12-31", 59, 18, 20): """🕰️ الناس تعدّ الثواني لسنة جديدة… وأنت، ماذا قدّمتَ لغدك؟
 
-مضت أيامه كأنها ساعة، ولم يبقَ لنا منها إلا ما قدّمناه لله.
+قبل أن تستقبل سنةً آتية، حاسِب نفسك على سنةٍ مضت:
+كم صلاةٍ أخّرتَ؟ كم قلبٍ كسرتَ؟ وكم ذنبٍ قلتَ عنه: «غدًا أتوب»؟
 
-الليلة يسأل الناس: ماذا يحمل لنا الغد؟
-والقرآن يسألك سؤالًا أعمق: ماذا قدّمتَ أنت لغدك؟
+الألعاب النارية تضيء لحظةً ثم تنطفئ،
+وركعتان في جوف الليل والناس في غفلة، نورٌ يبقى لك 🤍
 
-فغدُك الحقيقي ليس رقمًا يتبدّل في التقويم، بل يومٌ تلقى فيه ربك.
-إن أحسنتَ فاحمده، وإن قصّرتَ فباب التوبة ما زال مفتوحًا 🤍
+لا تجعلها عبادة ليلةٍ واحدة، بل بدايةً لا تنقطع.
 
-A year has closed. Don't only ask what tomorrow holds for you; ask what you have sent ahead for it.""",
+Everyone is counting down the seconds. What have you sent ahead for your tomorrow?""",
 }
 
 # Hashtags (Instagram allows 5). Balanced and dynamic: one big-reach tag, the surah, a mood tag,
