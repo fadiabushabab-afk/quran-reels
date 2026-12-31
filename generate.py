@@ -764,6 +764,21 @@ HOOKS = {
                 "🌅 قبل أن يبدأ يومك… استمع | Before your day begins, listen"],
 }
 
+# Caption opening written for one passage on one date; every other day uses HOOKS.
+OCCASION_HOOKS = {
+    ("2026-12-31", 59, 18, 20): """⏳ عامٌ كامل طُويت صفحاته… بكل ما كتبناه فيها.
+
+مضت أيامه كأنها ساعة، ولم يبقَ لنا منها إلا ما قدّمناه لله.
+
+الليلة يسأل الناس: ماذا يحمل لنا الغد؟
+والقرآن يسألك سؤالًا أعمق: ماذا قدّمتَ أنت لغدك؟
+
+فغدُك الحقيقي ليس رقمًا يتبدّل في التقويم، بل يومٌ تلقى فيه ربك.
+إن أحسنتَ فاحمده، وإن قصّرتَ فباب التوبة ما زال مفتوحًا 🤍
+
+A year has closed. Don't only ask what tomorrow holds for you; ask what you have sent ahead for it.""",
+}
+
 # Hashtags (Instagram allows 5). Balanced and dynamic: one big-reach tag, the surah, a mood tag,
 # a discovery tag (Arabic / English in turn) and a sadaqah jariyah tag. Rotated at random each reel.
 REACH_TAGS = ["#quran", "#islam", "#muslim", "#القران_الكريم"]
@@ -943,7 +958,7 @@ def main():
         is_dua = "دعاء" in (p[3] if len(p) > 3 else "")
         kind = ("friday" if friday else "dua" if is_dua
                 else "morning" if args.slot == "morning" and rng.random() < 0.5 else "comfort")
-        hook = rng.choice(HOOKS[kind])
+        hook = (OCCASION_HOOKS.get((today.isoformat(), *p[:3])) if not section else None) or rng.choice(HOOKS[kind])
         tags = args.hashtags or hashtags_for(verses, group, friday, is_dua, rng)
         with open(os.path.join(args.out, "caption.txt"), "w", encoding="utf-8") as f:
             act = actions.action_for(p, friday)

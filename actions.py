@@ -26,6 +26,8 @@ BY_PASSAGE = {
                   "Recite Al-Ikhlas, Al-Falaq and An-Nas tonight before you sleep"),
     (1, 1, 7): ("في صلاتك القادمة اقرأ الفاتحة متأنيًا، آيةً آية",
                 "In your next prayer, recite Al-Fatiha slowly, verse by verse"),
+    (59, 18, 20): ("قبل أن تنام الليلة حاسِب نفسك: ذنبٌ تتركه، وطاعةٌ تثبت عليها",
+                   "Before you sleep, take account of yourself: one sin to leave, one good deed to keep"),
     (67, 1, 30): ("اقرأ سورة الملك الليلة", "Recite Surat Al-Mulk tonight"),
     (67, 1, 5): ("اقرأ سورة الملك الليلة", "Recite Surat Al-Mulk tonight"),
     (67, 26, 30): ("اقرأ سورة الملك الليلة", "Recite Surat Al-Mulk tonight"),
