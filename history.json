@@ -2196,5 +2196,23 @@
   "posted": {
    "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2027-01-01-evening"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "surah": 9,
+  "start": 40,
+  "end": 40,
+  "group": 1,
+  "friday": false,
+  "title": "السكينة في الغار",
+  "reciter": "ayyoub",
+  "background": "video: WhatsApp_Video_2026-11-10_at_9.02.43_AM.mp4",
+  "seconds": 59.8,
+  "cover_ms": 1500,
+  "action": "حافظ اليوم على أذكار الصباح والمساء",
+  "slot": "evening",
+  "posted": {
+   "manual": "https://github.com/fadiabushabab-afk/quran-reels/releases/tag/reel-2027-01-02-evening"
+  }
  }
 ]
